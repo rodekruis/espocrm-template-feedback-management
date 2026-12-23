@@ -29,7 +29,7 @@ Installation stops with a message, and changes nothing, if an entity with the sa
 3. Give the roles access to the new entities and add them to the navbar.
 4. [Connect the entities](#connect-the-entities) to the instance's own feedback entity.
 5. Create or import the levels and codes, [Level 1 first](cascading-select.md#creating-or-importing-hierarchy-records-required).
-6. For AI features, follow [Set up QFA on an instance](https://github.com/rodekruis/qualitative-feedback-analysis/blob/main/docs/integrations/espo-crm.md#set-up-qfa-on-an-instance).
+6. For AI features, follow [Using QFA flowcharts on other instances](https://github.com/rodekruis/qualitative-feedback-analysis/blob/main/docs/integrations/espo-crm-other-instances.md#onboarding-an-instance).
    The flowcharts need the Advanced Pack and EspoCRM 9.2.3 or higher.
 7. Test with made-up records before real use.
 

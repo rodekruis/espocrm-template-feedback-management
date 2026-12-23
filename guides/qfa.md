@@ -523,7 +523,7 @@ The flowchart-based integration requires the [EspoCRM Advanced Pack](https://www
 
 3. Store the API key in EspoCRM App Secrets. Do not hard-code it in a flowchart or formula script. 
 
-4. Import the required flowcharts from the [QFA repository](https://github.com/rodekruis/qualitative-feedback-analysis/tree/main/scripts/espo_crm/flowcharts), following [Set up QFA on an instance](https://github.com/rodekruis/qualitative-feedback-analysis/blob/main/docs/integrations/espo-crm.md#set-up-qfa-on-an-instance). 
+4. Import the required flowcharts from the [QFA repository](https://github.com/rodekruis/qualitative-feedback-analysis/tree/main/scripts/espo_crm/flowcharts), following [Using QFA flowcharts on other instances](https://github.com/rodekruis/qualitative-feedback-analysis/blob/main/docs/integrations/espo-crm-other-instances.md#onboarding-an-instance). 
 
 5. Map the EspoCRM input fields, output fields, and relationships used by each QFA function. 
 
