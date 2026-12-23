@@ -1,0 +1,33 @@
+{
+    "module": "FeedbackAdminLevels",
+    "output": "admin-levels.zip",
+    "retention": "data/feedback-admin-levels-retention.json",
+    "client": {
+        "directory": "client/custom/src/handlers/feedback-admin-levels",
+        "prefix": "custom:handlers/feedback-admin-levels/",
+        "handlers": {
+            "admin-level2-by-level1": "adminLevel2-by-adminLevel1",
+            "admin-level3-by-level1-and-2": "adminLevel3-filtered"
+        }
+    },
+    "entities": {
+        "CAdminlevel1": {
+            "removedLinks": [
+                "feedbackDatas",
+                "communityMeetingDatas"
+            ]
+        },
+        "CAdminLevel2": {
+            "removedLinks": [
+                "feedbackDatas",
+                "communityMeetingDatas"
+            ]
+        },
+        "CAdminLevel3": {
+            "removedLinks": [
+                "feedbackDatas",
+                "communityMeetingDatas"
+            ]
+        }
+    }
+}

@@ -16,6 +16,10 @@
         "adminLevel2": {
             "layout": null,
             "selectPrimaryFilterName": null
+        },
+        "communityMeetingDatas": {
+            "layout": null,
+            "selectPrimaryFilterName": null
         }
     }
 }

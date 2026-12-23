@@ -8,7 +8,8 @@
         "CCodingLevel1": "Coding Level 1",
         "CCodingLevel2": "Coding Level 2",
         "CCodingLevel3": "Coding Level 3",
-        "CReporting": "Reporting"
+        "CReporting": "Reporting",
+        "CCommunityMeetingData": "Community Meeting Data"
     },
     "scopeNamesPlural": {
         "CFeedbackData": "Feedback Data",
@@ -19,6 +20,7 @@
         "CCodingLevel1": "Coding Level 1s",
         "CCodingLevel2": "Coding Level 2s",
         "CCodingLevel3": "Coding Level 3s",
-        "CReporting": "Reportings"
+        "CReporting": "Reportings",
+        "CCommunityMeetingData": "Community Meeting Data"
     }
 }

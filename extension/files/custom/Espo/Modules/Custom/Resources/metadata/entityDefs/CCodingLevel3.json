@@ -48,6 +48,9 @@
             "type": "text",
             "rowsMin": 2,
             "cutHeight": 200
+        },
+        "feedbackDatas1": {
+            "type": "linkMultiple"
         }
     },
     "links": {
@@ -84,6 +87,13 @@
         "feedbackDatas": {
             "type": "hasMany",
             "foreign": "codingLevel3",
+            "entity": "CFeedbackData",
+            "audited": false
+        },
+        "feedbackDatas1": {
+            "type": "hasMany",
+            "relationName": "cFeedbackDataCodingLevel3",
+            "foreign": "codingLevel3s",
             "entity": "CFeedbackData",
             "audited": false
         }

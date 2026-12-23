@@ -17,10 +17,73 @@
                         "type": "equals",
                         "attribute": "method",
                         "value": "analyze"
+                    },
+                    {
+                        "type": "equals",
+                        "attribute": "promptType",
+                        "value": "freeForm"
                     }
                 ]
             },
             "required": {
+                "conditionGroup": [
+                    {
+                        "type": "equals",
+                        "attribute": "promptType",
+                        "value": "freeForm"
+                    }
+                ]
+            }
+        },
+        "feedbackDatas": {
+            "visible": {
+                "conditionGroup": [
+                    {
+                        "type": "isEmpty",
+                        "attribute": "modelResponse"
+                    },
+                    {
+                        "type": "has",
+                        "attribute": "dataSourceType",
+                        "value": "feedback"
+                    }
+                ]
+            },
+            "required": null
+        },
+        "communityMeetingDatas": {
+            "visible": {
+                "conditionGroup": [
+                    {
+                        "type": "isEmpty",
+                        "attribute": "modelResponse"
+                    },
+                    {
+                        "type": "has",
+                        "attribute": "dataSourceType",
+                        "value": "community_meeting"
+                    }
+                ]
+            },
+            "required": null
+        },
+        "responseQuality": {
+            "required": null
+        },
+        "promptTemplate": {
+            "visible": {
+                "conditionGroup": [
+                    {
+                        "type": "equals",
+                        "attribute": "promptType",
+                        "value": "template"
+                    }
+                ]
+            },
+            "invalid": null
+        },
+        "promptType": {
+            "visible": {
                 "conditionGroup": [
                     {
                         "type": "equals",
@@ -29,9 +92,6 @@
                     }
                 ]
             }
-        },
-        "feedbackDatas": {
-            "visible": null
         }
     }
 }

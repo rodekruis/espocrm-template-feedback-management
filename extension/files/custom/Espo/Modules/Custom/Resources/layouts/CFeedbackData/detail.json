@@ -41,6 +41,35 @@
         "rows": [
             [
                 {
+                    "name": "autoCodingStatus"
+                },
+                false
+            ],
+            [
+                {
+                    "name": "codingLevel1s"
+                },
+                {
+                    "name": "codingLevel2s"
+                },
+                {
+                    "name": "codingLevel3s"
+                }
+            ]
+        ],
+        "dynamicLogicVisible": null,
+        "style": "danger",
+        "dynamicLogicStyled": null,
+        "tabBreak": false,
+        "hidden": false,
+        "noteText": null,
+        "noteStyle": "info",
+        "customLabel": "Prototype for Ukraine"
+    },
+    {
+        "rows": [
+            [
+                {
                     "name": "codingLevel1"
                 },
                 {
@@ -51,9 +80,7 @@
                 }
             ],
             [
-                {
-                    "name": "autoCodingStatus"
-                },
+                false,
                 {
                     "name": "autoCodingConfidence"
                 },
@@ -75,16 +102,21 @@
                 },
                 {
                     "name": "autoSensitive"
-                },
+                }
+            ],
+            [
                 {
                     "name": "autoSensitiveExplanation"
+                },
+                {
+                    "name": "autoSensitiveConfidence"
                 }
             ]
         ],
         "dynamicLogicVisible": null,
         "style": "info",
         "dynamicLogicStyled": null,
-        "tabBreak": false,
+        "tabBreak": true,
         "tabLabel": null,
         "hidden": false,
         "noteText": null,
@@ -283,6 +315,14 @@
                 false,
                 {
                     "name": "durationDigitalToClosure"
+                }
+            ],
+            [
+                {
+                    "name": "durationToClosureDays"
+                },
+                {
+                    "name": "recordClosedWithinTargetResponseTime"
                 }
             ]
         ],

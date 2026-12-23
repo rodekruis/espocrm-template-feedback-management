@@ -1,6 +1,8 @@
 [
     "branch",
     "status",
+    "serviceArea",
+    "project",
     "feedbackPriorityLevel",
     "feedbackChannel",
     "createdAt",
@@ -19,5 +21,6 @@
     "autoSensitiveStatus",
     "autoSummaryErrorCode",
     "autoCodingErrorCode",
-    "autoSensitiveErrorCode"
+    "autoSensitiveErrorCode",
+    "followUpNeeded"
 ]

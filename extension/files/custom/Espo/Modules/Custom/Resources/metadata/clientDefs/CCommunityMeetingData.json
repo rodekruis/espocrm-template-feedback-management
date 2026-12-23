@@ -1,0 +1,27 @@
+{
+    "controller": "controllers/record",
+    "boolFilterList": [
+        "onlyMy"
+    ],
+    "iconClass": "fas fa-user-group",
+    "relationshipPanels": {
+        "adminLevel2": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "adminLevel3": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "insights": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "adminLevel1": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        }
+    },
+    "kanbanViewMode": false,
+    "color": null
+}

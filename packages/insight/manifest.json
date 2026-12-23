@@ -1,0 +1,12 @@
+{
+    "name": "QFA Insight",
+    "version": "0.2.0",
+    "acceptableVersions": [
+        ">=9.0.0"
+    ],
+    "php": [
+        ">=8.2"
+    ],
+    "author": "Netherlands Red Cross",
+    "description": "Standalone Insight entity. Configure source relationships and QFA BPM integration separately."
+}

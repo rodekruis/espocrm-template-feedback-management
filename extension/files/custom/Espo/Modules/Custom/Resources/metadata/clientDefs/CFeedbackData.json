@@ -36,9 +36,21 @@
             "layout": null,
             "selectPrimaryFilterName": null,
             "selectHandler": "custom:handlers/select-related/codingLevel3-filtered"
+        },
+        "codingLevel1s": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "codingLevel2s": {
+            "layout": null,
+            "selectPrimaryFilterName": null
+        },
+        "codingLevel3s": {
+            "layout": null,
+            "selectPrimaryFilterName": null
         }
     },
     "kanbanViewMode": false,
     "color": null,
-    "sidePanels": {}
+    "sidePanels": []
 }

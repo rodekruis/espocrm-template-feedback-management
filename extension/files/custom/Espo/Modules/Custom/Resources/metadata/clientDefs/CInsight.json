@@ -8,6 +8,10 @@
         "feedbackDatas": {
             "layout": null,
             "selectPrimaryFilterName": null
+        },
+        "communityMeetingDatas": {
+            "layout": null,
+            "selectPrimaryFilterName": null
         }
     },
     "kanbanViewMode": false,

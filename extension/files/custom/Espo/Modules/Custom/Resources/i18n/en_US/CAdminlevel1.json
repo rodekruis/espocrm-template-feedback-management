@@ -2,12 +2,14 @@
     "fields": {
         "feedbackDatas": "Feedback Datas",
         "adminLevel2": "Admin Level 2",
-        "adminLevel3": "Admin Level 3"
+        "adminLevel3": "Admin Level 3",
+        "communityMeetingDatas": "Community Meeting Datas"
     },
     "links": {
         "feedbackDatas": "Feedback Datas",
         "adminLevel2": "Admin Level 2",
-        "adminLevel3": "Admin Level 3"
+        "adminLevel3": "Admin Level 3",
+        "communityMeetingDatas": "Community Meeting Datas"
     },
     "labels": {
         "Create CAdminlevel1": "Create Admin Level 1"
