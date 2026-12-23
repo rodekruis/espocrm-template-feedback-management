@@ -1,0 +1,18 @@
+{
+    "module": "QfaInsight",
+    "output": "insight.zip",
+    "retention": "data/qfa-insight-retention.json",
+    "entities": {
+        "CInsight": {
+            "removedLinks": [
+                "feedbackDatas",
+                "communityMeetingDatas"
+            ],
+            "removedLayoutItems": {
+                "listSmall": [
+                    "numberOfFormsUsed"
+                ]
+            }
+        }
+    }
+}

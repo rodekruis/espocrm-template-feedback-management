@@ -1234,6 +1234,47 @@
             },
             "audited": true,
             "maxLength": 100
+        },
+        "durationToClosureDays": {
+            "notNull": false,
+            "type": "float",
+            "audited": true,
+            "readOnly": true,
+            "decimalPlaces": 2,
+            "tooltip": true
+        },
+        "recordClosedWithinTargetResponseTime": {
+            "type": "enum",
+            "options": [
+                "",
+                "yes",
+                "no"
+            ],
+            "style": [],
+            "maxLength": 100,
+            "readOnly": true,
+            "tooltip": true
+        },
+        "autoSensitiveConfidence": {
+            "notNull": false,
+            "type": "float",
+            "min": 0,
+            "max": 1
+        },
+        "codingLevel1s": {
+            "type": "linkMultiple"
+        },
+        "codingLevel2s": {
+            "type": "linkMultiple"
+        },
+        "codingLevel3s": {
+            "type": "linkMultiple"
+        },
+        "location": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "audited": true
         }
     },
     "links": {
@@ -1297,6 +1338,27 @@
             "foreign": "feedbackDatas",
             "entity": "CCodingLevel3",
             "audited": false
+        },
+        "codingLevel1s": {
+            "type": "hasMany",
+            "relationName": "cFeedbackDataCodingLevel1",
+            "foreign": "feedbackDatas1",
+            "entity": "CCodingLevel1",
+            "audited": false
+        },
+        "codingLevel2s": {
+            "type": "hasMany",
+            "relationName": "cFeedbackDataCodingLevel2",
+            "foreign": "feedbackDatas1",
+            "entity": "CCodingLevel2",
+            "audited": false
+        },
+        "codingLevel3s": {
+            "type": "hasMany",
+            "relationName": "cFeedbackDataCodingLevel3",
+            "foreign": "feedbackDatas1",
+            "entity": "CCodingLevel3",
+            "audited": false
         }
     },
     "collection": {
@@ -1309,7 +1371,8 @@
             "feedbackDescription"
         ],
         "fullTextSearch": true,
-        "countDisabled": false
+        "countDisabled": false,
+        "filters": []
     },
     "indexes": {
         "name": {
@@ -1337,5 +1400,6 @@
             ]
         }
     },
-    "optimisticConcurrencyControl": false
+    "optimisticConcurrencyControl": false,
+    "transactionalSave": false
 }

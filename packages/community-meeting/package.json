@@ -1,0 +1,29 @@
+{
+    "module": "QfaCommunityMeeting",
+    "output": "community-meeting.zip",
+    "retention": "data/qfa-community-meeting-retention.json",
+    "entities": {
+        "CCommunityMeetingData": {
+            "removedLinks": [
+                "adminLevel1",
+                "adminLevel2",
+                "adminLevel3",
+                "insights"
+            ],
+            "removedLayoutItems": {
+                "detail": [
+                    "adminlevel1"
+                ],
+                "filters": [
+                    "adminlevel1"
+                ],
+                "list": [
+                    "adminlevel1"
+                ],
+                "listSmall": [
+                    "adminlevel1"
+                ]
+            }
+        }
+    }
+}

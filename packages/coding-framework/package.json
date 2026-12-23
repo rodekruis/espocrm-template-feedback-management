@@ -1,0 +1,38 @@
+{
+    "module": "QfaCodingFramework",
+    "output": "coding-framework.zip",
+    "retention": "data/qfa-coding-framework-retention.json",
+    "client": {
+        "directory": "client/custom/src/handlers/qfa-coding-framework",
+        "prefix": "custom:handlers/qfa-coding-framework/",
+        "handlers": {
+            "coding-level2-by-level1": "codingLevel2-by-codingLevel1",
+            "coding-level3-by-level1-and-2": "codingLevel3-filtered"
+        }
+    },
+    "entities": {
+        "CCodingLevel1": {
+            "removedLinks": [
+                "feedbackDatas",
+                "feedbackDatas1"
+            ],
+            "removedLayoutItems": {
+                "detailSmall": [
+                    "nameEN"
+                ]
+            }
+        },
+        "CCodingLevel2": {
+            "removedLinks": [
+                "feedbackDatas",
+                "feedbackDatas1"
+            ]
+        },
+        "CCodingLevel3": {
+            "removedLinks": [
+                "feedbackDatas",
+                "feedbackDatas1"
+            ]
+        }
+    }
+}

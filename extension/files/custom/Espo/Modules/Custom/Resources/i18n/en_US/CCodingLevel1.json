@@ -3,12 +3,14 @@
         "codingLevel3": "Coding Level 3",
         "codingLevel2": "Coding Level 2",
         "feedbackDatas": "Feedback Datas",
-        "nameEn": "NameEn"
+        "nameEn": "NameEn",
+        "feedbackDatas1": "Feedback Datas1"
     },
     "links": {
         "codingLevel3": "Coding Level 3",
         "codingLevel2": "Coding Level 2",
-        "feedbackDatas": "Feedback Datas"
+        "feedbackDatas": "Feedback Datas",
+        "feedbackDatas1": "Feedback Datas1"
     },
     "labels": {
         "Create CCodingLevel1": "Create Coding Level 1"

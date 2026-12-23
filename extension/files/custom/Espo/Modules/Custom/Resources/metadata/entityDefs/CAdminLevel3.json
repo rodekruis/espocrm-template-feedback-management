@@ -43,6 +43,9 @@
         },
         "adminLevel2": {
             "type": "link"
+        },
+        "communityMeetingDatas": {
+            "type": "linkMultiple"
         }
     },
     "links": {
@@ -80,6 +83,12 @@
             "type": "belongsTo",
             "foreign": "adminLevel3",
             "entity": "CAdminLevel2",
+            "audited": false
+        },
+        "communityMeetingDatas": {
+            "type": "hasMany",
+            "foreign": "adminLevel3",
+            "entity": "CCommunityMeetingData",
             "audited": false
         }
     },

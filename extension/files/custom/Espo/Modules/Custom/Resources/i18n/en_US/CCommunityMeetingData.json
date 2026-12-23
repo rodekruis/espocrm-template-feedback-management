@@ -1,0 +1,85 @@
+{
+    "fields": {
+        "dateOfMeeting": "Date of Meeting",
+        "gender": "Gender",
+        "groupSize": "Group Size",
+        "location": "Location",
+        "adminLevel2": "Admin Level2",
+        "adminLevel3": "Admin Level3",
+        "meetingNotes": "Meeting Notes",
+        "methodOfCollection": "Method of Collection",
+        "noteTaker": "Note Taker",
+        "project": "Project",
+        "ageGroup": "Age Group",
+        "generatedTitle": "Title (AI)",
+        "generatedSummary": "Generated Summary",
+        "autoSummaryStatus": "Auto Summary Status (AI)",
+        "autoSummaryErrorCode": "Auto Summary Error Code (AI)",
+        "autoSummaryErrorMessage": "Auto Summary Error Message (AI)",
+        "meetingID": "Meeting ID",
+        "insights": "Insights",
+        "format": "Format",
+        "adminLevel1": "Admin Level 1"
+    },
+    "links": {
+        "adminLevel2": "Admin Level2",
+        "adminLevel3": "Admin Level3",
+        "insights": "Insights",
+        "adminLevel1": "Admin Level 1"
+    },
+    "labels": {
+        "Create CCommunityMeetingData": "Create Community Meeting Data"
+    },
+    "options": {
+        "gender": {
+            "": "",
+            "male": "Male",
+            "female": "Female",
+            "mixed": "Mixed"
+        },
+        "groupSize": {
+            "": "",
+            "0_5": "0 to 5",
+            "5_10": "5 to 10",
+            "10_15": "10 to 15",
+            "15_20": "15 to 20",
+            "20+": "20+",
+            "6_10": "6 to 10",
+            "11_15": "11 to 15",
+            "16_20": "16 to 20"
+        },
+        "methodOfCollection": {
+            "": "",
+            "fgd": "FGD",
+            "kii": "KII",
+            "other": "Other"
+        },
+        "ageGroup": {
+            "": "",
+            "under_18": "Under 18",
+            "18_39": "From 18 to 39",
+            "40_59": "From 40 to 59",
+            "60_or_above": "60 or above",
+            "prefer_not_to_say": "Prefer not to say",
+            "mixed": "Mixed",
+            "unknown": "Unknown"
+        },
+        "autoSummaryStatus": {
+            "not_requested": "Not Requested",
+            "requested": "Requested",
+            "processing": "Processing",
+            "completed": "Completed",
+            "failed": "Failed",
+            "human_review_required": "Human Review Required"
+        },
+        "format": {
+            "": "",
+            "perception_survey": "Perception Survey",
+            "other": "Other"
+        }
+    },
+    "tooltips": {
+        "generatedTitle": "This title is AI-generated and based solely on the meeting notes. It may contain inaccuracies or omissions.",
+        "autoSummaryStatus": "Controls and displays the status of automatic summarization. Set this field to 'Requested' to generate an AI summary. The status will be updated automatically as processing progresses."
+    }
+}

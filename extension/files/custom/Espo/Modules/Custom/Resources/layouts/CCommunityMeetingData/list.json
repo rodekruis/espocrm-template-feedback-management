@@ -1,0 +1,26 @@
+[
+    {
+        "name": "meetingID",
+        "width": 16,
+        "link": true,
+        "align": "left"
+    },
+    {
+        "name": "generatedTitle",
+        "width": 20,
+        "align": "left"
+    },
+    {
+        "name": "adminlevel1",
+        "width": 16
+    },
+    {
+        "name": "noteTaker",
+        "width": 16
+    },
+    {
+        "name": "dateOfMeeting",
+        "width": 20,
+        "align": "left"
+    }
+]

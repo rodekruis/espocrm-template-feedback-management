@@ -50,7 +50,7 @@ This template is designed so anyone, no matter their digital skills, can collect
 
 ### Hard Requirements
 These are needed to install and use the template:
-- Installed EspoCRM **v7.2 or higher** ([docs](https://github.com/rodekruis/EspoCRM-knowledge-base/wiki/Installation#install-a-virtual-machine-for-espocrm-in-azure)) 
+- Installed EspoCRM **v10.0 or higher** (the [separate packages](/guides/onboarding.md) work from v9.0) ([docs](https://github.com/rodekruis/EspoCRM-knowledge-base/wiki/Installation#install-a-virtual-machine-for-espocrm-in-azure)) 
 - **Admin user** access to install the template
 - Already procured and installed **[EspoCRM Advanced Pack extension](https://www.espocrm.com/extensions/advanced-pack/)**  
 
@@ -69,7 +69,9 @@ These are not required, but will improve your experience:
 ---
 
 ## Installation
-The following steps will install the template itself and recommends the installation of additions and changes to the UI. See [INSTALL.md](INSTALL.md) for a more detailed guide with screenshots, also for integration of KoboToolbox with template.
+The following steps will install the template itself and recommends the installation of additions and changes to the UI. For KoboToolbox, see the [Kobo Integration Guide](/guides/kobo-integration.md).
+
+**Does the instance already have its own feedback entity?** Then do not install the full template. Add only the parts you miss (Insight, coding framework, community meetings or admin levels) with the [Onboarding Guide](/guides/onboarding.md).
 
 1. Download the [latest release ZIP](extension.zip) from this repository.  
 2. Log in as **Admin** in your EspoCRM instance.  
@@ -110,6 +112,7 @@ At a high level, using the Feedback Management template typically involves the f
 6. For more examples and explanations, see [User Guide](/guides/user.md).
 
 For more in-depth guides for specific roles, see the [Guides]() section.
+- [**Onboarding Guide**](/guides/onboarding.md) - Explains how to set up a new instance, install the separate packages, and publish new versions of them.
 - [**Admin Guide**](/guides/admin.md) -  Explains core administrative setup, including system configuration, basic entities, and initial settings required to operate the template.
 - [**Cascading Selects Guide**](/guides/cascading-select.md) - Describes how hierarchical selections (e.g. administrative levels and coding frameworks) are structured, populated, and kept consistent using cascading selects.
 - [**Kobo Integration Guide**](/guides/kobo-integration.md) - Covers how to integrate KoboToolbox forms with EspoCRM to ingest feedback data, including mapping fields and handling structured submissions.

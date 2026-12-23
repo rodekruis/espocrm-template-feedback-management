@@ -28,5 +28,8 @@
     ],
     "collaborators": false,
     "assignedUsers": false,
+    "pipelines": false,
+    "categories": false,
+    "lockable": false,
     "isCustomExported": true
 }

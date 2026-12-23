@@ -43,38 +43,6 @@
             "sourceList": [],
             "accept": []
         },
-        "chunksSummarized": {
-            "type": "text",
-            "rowsMin": 2,
-            "cutHeight": 200,
-            "readOnly": true,
-            "audited": true
-        },
-        "confidenceScore": {
-            "type": "varchar",
-            "maxLength": 100,
-            "audited": true,
-            "options": []
-        },
-        "costPerOutputToken": {
-            "notNull": false,
-            "type": "float",
-            "readOnly": true,
-            "tooltip": true
-        },
-        "costPerPromptToken": {
-            "notNull": false,
-            "type": "float",
-            "default": 1.71e-6,
-            "readOnly": true,
-            "tooltip": true
-        },
-        "coverage": {
-            "type": "varchar",
-            "maxLength": 200,
-            "options": [],
-            "tooltip": true
-        },
         "freeTextPrompt": {
             "type": "text",
             "rowsMin": 2,
@@ -82,24 +50,6 @@
             "audited": true,
             "tooltip": true,
             "readOnlyAfterCreate": true
-        },
-        "insightVerified": {
-            "type": "enum",
-            "options": [
-                "",
-                "approve",
-                "review",
-                "decline"
-            ],
-            "style": {
-                "": null,
-                "approve": "success",
-                "review": "warning",
-                "decline": "danger"
-            },
-            "displayAsLabel": true,
-            "audited": true,
-            "maxLength": 100
         },
         "insightsID": {
             "type": "number",
@@ -110,21 +60,6 @@
             "padLength": 4,
             "prefix": "Insight-"
         },
-        "lock": {
-            "notNull": true,
-            "type": "bool",
-            "audited": true
-        },
-        "modelCompletionTokens": {
-            "type": "int",
-            "audited": true,
-            "readOnly": true
-        },
-        "modelPromptTokens": {
-            "type": "int",
-            "audited": true,
-            "readOnly": true
-        },
         "modelResponse": {
             "type": "text",
             "rowsMin": 2,
@@ -133,21 +68,6 @@
             "readOnly": true,
             "tooltip": true
         },
-        "modelTotalTokens": {
-            "type": "int",
-            "audited": true,
-            "readOnly": true
-        },
-        "numberOfChunks": {
-            "type": "int",
-            "audited": true,
-            "readOnly": true
-        },
-        "numberOfFormsUsed": {
-            "type": "int",
-            "audited": true,
-            "readOnly": true
-        },
         "processingMessage": {
             "type": "text",
             "rowsMin": 2,
@@ -155,35 +75,12 @@
             "default": "Currently processing input. Please refresh the page again in 2 minutes to see new status.",
             "readOnly": true
         },
-        "quotes": {
-            "type": "text",
-            "rowsMin": 2,
-            "cutHeight": 200,
-            "audited": true
-        },
-        "recommendedAction": {
-            "type": "text",
-            "rowsMin": 2,
-            "cutHeight": 200,
-            "audited": true
-        },
-        "responseGenerationTime": {
-            "notNull": false,
-            "type": "float",
-            "audited": true
-        },
         "title": {
             "type": "text",
             "rowsMin": 2,
             "cutHeight": 200,
             "rows": 1,
             "audited": true
-        },
-        "totalCost": {
-            "notNull": false,
-            "type": "float",
-            "readOnly": true,
-            "tooltip": true
         },
         "userPromptInstructions": {
             "type": "text",
@@ -195,7 +92,7 @@
         "feedbackDatas": {
             "type": "linkMultiple",
             "audited": true,
-            "required": true,
+            "required": false,
             "tooltip": true,
             "readOnlyAfterCreate": true
         },
@@ -206,11 +103,7 @@
                 "summarize_aggregate",
                 "analyze"
             ],
-            "style": {
-                "": null,
-                "summarize_aggregate": null,
-                "analyze": null
-            },
+            "style": [],
             "audited": true,
             "tooltip": true,
             "maxLength": 100,
@@ -221,22 +114,17 @@
             "required": true,
             "options": [
                 "",
-                "english",
                 "ukrainian",
+                "english",
                 "french",
-                "russian"
+                "dutch"
             ],
-            "style": {
-                "": null,
-                "english": null,
-                "ukrainian": null,
-                "french": null,
-                "russian": null
-            },
+            "style": [],
             "default": null,
-            "isSorted": true,
+            "isSorted": false,
             "audited": true,
-            "maxLength": 100
+            "maxLength": 100,
+            "readOnlyAfterCreate": true
         },
         "autoInsightErrorCode": {
             "type": "text",
@@ -273,6 +161,129 @@
             "audited": true,
             "readOnly": true,
             "maxLength": 100
+        },
+        "communityMeetingDatas": {
+            "type": "linkMultiple",
+            "audited": true,
+            "readOnlyAfterCreate": true,
+            "tooltip": true
+        },
+        "qualityText": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "tooltip": true
+        },
+        "qualityScore": {
+            "notNull": false,
+            "type": "float"
+        },
+        "requestID": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200
+        },
+        "responseQuality": {
+            "type": "enum",
+            "options": [
+                "",
+                "1",
+                "0.5",
+                "0"
+            ],
+            "style": {
+                "0": "danger",
+                "1": "success",
+                "0.5": "warning"
+            },
+            "default": null,
+            "maxLength": 100,
+            "audited": true,
+            "displayAsLabel": true
+        },
+        "autoLangfuseErrorCode": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "readOnly": true,
+            "audited": true
+        },
+        "autoLangfuseErrorMessage": {
+            "type": "text",
+            "rowsMin": 2,
+            "cutHeight": 200,
+            "readOnly": true,
+            "audited": true
+        },
+        "promptTemplate": {
+            "type": "enum",
+            "options": [
+                "select",
+                "01_main_themes",
+                "02_unmet_needs",
+                "03_protection_safeguarding_psea",
+                "04_service_complaints",
+                "05_positive_feedback",
+                "06_rumours_misinformation",
+                "07_promise_delivery_gap",
+                "08_exclusion_access",
+                "09_improvement_suggestions",
+                "10_follow_up_expected"
+            ],
+            "style": {
+                "select": "info"
+            },
+            "default": "select",
+            "maxLength": 100,
+            "readOnlyAfterCreate": true
+        },
+        "promptType": {
+            "type": "enum",
+            "options": [
+                "",
+                "freeForm",
+                "template"
+            ],
+            "style": [],
+            "maxLength": 100
+        },
+        "ukraineDataType": {
+            "type": "multiEnum",
+            "storeArrayValues": true,
+            "default": [],
+            "options": [
+                "feedback",
+                "appeals"
+            ],
+            "style": [],
+            "displayAsLabel": true
+        },
+        "selectAllFeedback": {
+            "notNull": true,
+            "type": "bool"
+        },
+        "dataSourceType": {
+            "type": "multiEnum",
+            "storeArrayValues": true,
+            "required": true,
+            "default": [
+                "feedback"
+            ],
+            "options": [
+                "feedback",
+                "community_meeting"
+            ],
+            "style": [],
+            "readOnlyAfterCreate": true,
+            "tooltip": true
+        },
+        "numberOfFeedbackRecordsUsed": {
+            "type": "int",
+            "readOnly": true
+        },
+        "numberOfMeetingRecordsUsed": {
+            "type": "int",
+            "readOnly": true
         }
     },
     "links": {
@@ -308,6 +319,13 @@
             "foreign": "insights",
             "entity": "CFeedbackData",
             "audited": false
+        },
+        "communityMeetingDatas": {
+            "type": "hasMany",
+            "relationName": "cCommunityMeetingDataInsight",
+            "foreign": "insights",
+            "entity": "CCommunityMeetingData",
+            "audited": true
         }
     },
     "collection": {

@@ -1,0 +1,86 @@
+{
+    "fields": {
+        "generatedTitle": {
+            "visible": {
+                "conditionGroup": [
+                    {
+                        "type": "and",
+                        "value": [
+                            {
+                                "type": "isNotEmpty",
+                                "attribute": "id"
+                            },
+                            {
+                                "type": "isNotEmpty",
+                                "attribute": "meetingNotes"
+                            }
+                        ]
+                    }
+                ]
+            }
+        },
+        "generatedSummary": {
+            "visible": {
+                "conditionGroup": [
+                    {
+                        "type": "isNotEmpty",
+                        "attribute": "generatedSummary"
+                    }
+                ]
+            }
+        },
+        "meetingID": {
+            "visible": {
+                "conditionGroup": [
+                    {
+                        "type": "isNotEmpty",
+                        "attribute": "id"
+                    }
+                ]
+            }
+        }
+    },
+    "options": {
+        "autoSummaryStatus": [
+            {
+                "optionList": [
+                    "not_requested",
+                    "requested"
+                ],
+                "conditionGroup": [
+                    {
+                        "type": "equals",
+                        "attribute": "autoSummaryStatus",
+                        "value": "not_requested"
+                    }
+                ]
+            },
+            {
+                "optionList": [
+                    "not_requested",
+                    "requested"
+                ],
+                "conditionGroup": [
+                    {
+                        "type": "equals",
+                        "attribute": "autoSummaryStatus",
+                        "value": "completed"
+                    }
+                ]
+            },
+            {
+                "optionList": [
+                    "not_requested",
+                    "requested"
+                ],
+                "conditionGroup": [
+                    {
+                        "type": "equals",
+                        "attribute": "autoSummaryStatus",
+                        "value": "failed"
+                    }
+                ]
+            }
+        ]
+    }
+}

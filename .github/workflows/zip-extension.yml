@@ -6,6 +6,7 @@ on:
   push:
     branches:
       - main
+  pull_request:
   workflow_dispatch:
 
 jobs:
@@ -24,7 +25,18 @@ jobs:
       run: python3 tools/validate-extension.py extension
       working-directory: './repo/'
 
+    - name: Test packages
+      run: python3 -m unittest discover tests
+      working-directory: './repo/'
+
+    # Fails when a package changed without a higher version in its manifest.json.
+    - name: Build packages
+      run: python3 tools/build-packages.py
+      working-directory: './repo/'
+
+    # Pull requests stop here; ZIPs are only committed on main.
     - name: Remove old zip file
+      if: github.event_name != 'pull_request'
       uses: EndBug/add-and-commit@v9
       with:
         remove: 'extension.zip'
@@ -32,15 +44,18 @@ jobs:
         default_author: github_actions
 
     - name: Install zip
+      if: github.event_name != 'pull_request'
       uses: montudor/action-zip@v1
 
     - name: Create new zip file
+      if: github.event_name != 'pull_request'
       run: zip -qq -r ../extension.zip *
       working-directory: './repo/extension/'
 
-    - name: Commit new zip file
+    - name: Commit new zip files
+      if: github.event_name != 'pull_request'
       uses: EndBug/add-and-commit@v9
       with:
-        add: 'extension.zip --force'
+        add: '["extension.zip --force", "packages/*.zip"]'
         cwd: './repo/'
         default_author: github_actions

@@ -6,7 +6,10 @@
         "adminLevel1": "Admin Level 1",
         "codingLevel1": "Coding Level 1",
         "codingLevel2": "Coding Level 2",
-        "codingLevel3": "Coding Level 3"
+        "codingLevel3": "Coding Level 3",
+        "codingLevel1s": "Coding Level1s",
+        "codingLevel2s": "Coding Level2s",
+        "codingLevel3s": "Coding Level3s"
     },
     "labels": {
         "Create CFeedbackData": "Create Feedback Data"
@@ -118,7 +121,7 @@
         "isSensitiveRecord": "Is sensitive record",
         "autoCodingExplanation": "Explanation of Auto Coding Output (AI)",
         "autoCodingRequested": "Run Auto Coding (AI)",
-        "autoSummaryRequested": "Run Auto Summary (AI)",
+        "autoSummaryRequested": "Run Auto Summary (AI) (OLD)",
         "autoSensitiveRequested": "Run Auto Sensitive Detection (AI)",
         "autoCodingStatus": "Auto Coding Status (AI)",
         "autoSummaryStatus": "Auto Summary Status (AI)",
@@ -128,10 +131,17 @@
         "autoCodingErrorCode": "AutoCodingErrorCode",
         "autoCodingErrorMessage": "AutoCodingErrorMessage",
         "autoSummaryErrorCode": "Auto Summary Error Code (AI)",
-        "autoSummaryErrorMessage": "AutoSummaryErrorMessage",
+        "autoSummaryErrorMessage": "Auto Summary Error Message (AI)",
         "descriptionSummary": "Description Summary",
         "autoCodingConfidence": "Auto Coding Confidence",
-        "feedbackType": "Primary feedback type"
+        "feedbackType": "Primary feedback type",
+        "durationToClosureDays": "Closure Time (Days)",
+        "recordClosedWithinTargetResponseTime": "Record closed within target response time of NS",
+        "autoSensitiveConfidence": "Confidence in sensitivity classification",
+        "codingLevel1s": "Coding Level1s",
+        "codingLevel2s": "Coding Level2s",
+        "codingLevel3s": "Coding Level3s",
+        "location": "Location"
     },
     "options": {
         "branch": {
@@ -360,6 +370,11 @@
             "Question": "Question",
             "Reports and concerns": "Reports and concerns",
             "Allegations and incident report": "Allegations and incident report"
+        },
+        "recordClosedWithinTargetResponseTime": {
+            "": "",
+            "yes": "Yes",
+            "no": "No"
         }
     },
     "tooltips": {
@@ -403,6 +418,8 @@
         "autoSensitiveEnabled": "If enabled, the system automatically checks if this is likely to be sensitive feedback and gives output in the 'Auto Flagged Sensitive (AI)' and the 'Explanation automatically flagged sensitive (AI)' field.",
         "autoCodingStatus": "Controls and displays the status of automatic coding. Set this field to 'Requested' to start AI-assisted coding. The status will be updated automatically as processing progresses.",
         "autoSummaryStatus": "Controls and displays the status of automatic summarization. Set this field to 'Requested' to generate an AI summary. The status will be updated automatically as processing progresses.",
-        "autoSensitiveStatus": "Controls and displays the status of AI-based sensitive content detection. Set this field to 'Requested' to start the analysis. The status will be updated automatically as processing progresses."
+        "autoSensitiveStatus": "Controls and displays the status of AI-based sensitive content detection. Set this field to 'Requested' to start the analysis. The status will be updated automatically as processing progresses.",
+        "durationToClosureDays": "Total time between feedback collection and final closure, reflecting responsiveness from a community member perspective. In days.",
+        "recordClosedWithinTargetResponseTime": "Compares closure time with target response time (defined in Team description). Value \"None\" means no closure time (yet) or no target response time."
     }
 }
